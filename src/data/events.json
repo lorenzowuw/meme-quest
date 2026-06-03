@@ -1,0 +1,176 @@
+[
+  {
+    "id": "forest_traveler",
+    "title": "受困的旅人",
+    "description": "在森林深处，你发现一个被树藤缠绕的受伤旅人。他看到你后投来求助的目光。",
+    "choices": [
+      {
+        "id": "help",
+        "label": "伸出援手",
+        "description": "消耗体力帮助旅人脱困",
+        "effects": { "hpChange": -3, "cardReward": "generic_block" },
+        "outcomeText": "旅人感激你的帮助，将家传的格挡技巧教给了你。"
+      },
+      {
+        "id": "demand_payment",
+        "label": "索要报酬",
+        "description": "先谈好价钱再帮忙",
+        "effects": { "goldChange": 8 },
+        "outcomeText": "旅人虽然有些不情愿，但还是付了金币作为酬劳。"
+      },
+      {
+        "id": "ignore",
+        "label": "绕道走",
+        "description": "多一事不如少一事",
+        "effects": {},
+        "outcomeText": "你绕过旅人继续前行。身后传来一声叹息。"
+      }
+    ],
+    "areaId": "forest"
+  },
+  {
+    "id": "ruins_shrine",
+    "title": "古老祭坛",
+    "description": "在遗迹深处，你发现一座仍在运转的古老祭坛，散发着神秘的能量波动。",
+    "choices": [
+      {
+        "id": "offer_card",
+        "label": "献上技能卡",
+        "description": "将一张初始技能卡献给祭坛",
+        "effects": { "cardReward": "taichimonk_palm_2" },
+        "outcomeText": "祭坛吸收了卡牌的能量，吐出了一张更强大的技能卡！"
+      },
+      {
+        "id": "offer_gold",
+        "label": "献上金币",
+        "description": "向祭坛献上10金币",
+        "effects": { "goldChange": -10, "hpChange": 10 },
+        "outcomeText": "祭坛闪耀光芒，你的伤口被神秘力量治愈了。"
+      },
+      {
+        "id": "leave",
+        "label": "离开",
+        "description": "不打扰这座古老的祭坛",
+        "effects": {},
+        "outcomeText": "你默默离开，祭坛的光芒渐渐暗淡。"
+      }
+    ],
+    "areaId": "ruins"
+  },
+  {
+    "id": "flame_trader",
+    "title": "神秘商人",
+    "description": "在熔岩流淌的峡谷中，一个兜帽商人向你展示他手中的发光物品。",
+    "choices": [
+      {
+        "id": "accept",
+        "label": "接受交易",
+        "description": "用15金币交换一张稀有卡牌",
+        "effects": { "goldChange": -15, "cardReward": "generic_fireball" },
+        "outcomeText": "商人将一张火球术卡牌交到你手中，然后消失在热气中。"
+      },
+      {
+        "id": "bargain",
+        "label": "讨价还价",
+        "description": "尝试压低价格",
+        "effects": { "goldChange": -10, "cardReward": "generic_fireball" },
+        "outcomeText": "经过一番唇枪舌战，你用10金币买下了火球术卡牌。"
+      },
+      {
+        "id": "refuse",
+        "label": "拒绝",
+        "description": "不信任这个神秘商人",
+        "effects": {},
+        "outcomeText": "商人耸耸肩，消失在熔岩的热气中。"
+      }
+    ],
+    "areaId": "flame"
+  },
+  {
+    "id": "frost_pool",
+    "title": "冰晶泉水",
+    "description": "一座被冰晶环绕的泉水在月光下闪耀，散发着纯净的魔法能量。",
+    "choices": [
+      {
+        "id": "drink",
+        "label": "饮用泉水",
+        "description": "恢复生命值和能量",
+        "effects": { "hpChange": 15, "energyChange": 2 },
+        "outcomeText": "冰凉的泉水涌入体内，你感到疲劳一扫而空。"
+      },
+      {
+        "id": "collect",
+        "label": "收集冰晶",
+        "description": "带走一些冰晶作为材料",
+        "effects": { "goldChange": 10 },
+        "outcomeText": "你收集了一些纯净的冰晶，应该能卖个好价钱。"
+      },
+      {
+        "id": "meditate",
+        "label": "在泉边冥想",
+        "description": "感悟冰霜之力",
+        "effects": { "cardReward": "elementmage_bolt_1" },
+        "outcomeText": "在冥想中，你感受到了元素之力的流动。"
+      }
+    ],
+    "areaId": "frost"
+  },
+  {
+    "id": "chaos_rift",
+    "title": "虚空裂隙",
+    "description": "一道撕裂空间的裂隙出现在你面前，从裂隙中传来低沉的低语。",
+    "choices": [
+      {
+        "id": "enter",
+        "label": "进入裂隙",
+        "description": "冒险进入虚空（高风险高回报）",
+        "effects": { "hpChange": -10, "cardReward": "holylight_cleave_2" },
+        "outcomeText": "你在虚空中经历了严峻的考验，但带走了一张强大的卡牌。"
+      },
+      {
+        "id": "seal",
+        "label": "尝试封印",
+        "description": "用魔法能量封印裂隙",
+        "effects": { "goldChange": 20 },
+        "outcomeText": "你成功封印了裂隙，虚空的能量凝结成了金币。"
+      },
+      {
+        "id": "flee",
+        "label": "远离",
+        "description": "直觉告诉你最好离远点",
+        "effects": {},
+        "outcomeText": "你转身离开，裂隙的低语渐渐远去。"
+      }
+    ],
+    "areaId": "chaos"
+  },
+  {
+    "id": "universal_altar",
+    "title": "技能升级祭坛",
+    "description": "你遇到了一座破旧但仍在运转的祭坛，可以将一张技能卡提升到新的层次。",
+    "choices": [
+      {
+        "id": "upgrade_starter",
+        "label": "升级初始技能",
+        "description": "将一张初始白色技能卡升级为绿色",
+        "effects": { "cardReward": "ironwall_shield_2" },
+        "outcomeText": "祭坛发出柔和的光芒，你的技能卡被注入了新的力量！"
+      },
+      {
+        "id": "pay_gold",
+        "label": "支付金币升级",
+        "description": "花费20金币随机升级一张卡",
+        "effects": { "goldChange": -20, "cardReward": "shadowblade_strike_2" },
+        "outcomeText": "金币化作能量注入你的牌组，一张卡牌闪耀出更强的光芒。"
+      },
+      {
+        "id": "skip",
+        "label": "离开",
+        "description": "留到下次再说",
+        "effects": {},
+        "outcomeText": "祭坛的能量缓缓沉寂。"
+      }
+    ],
+    "areaId": "forest"
+  }
+]

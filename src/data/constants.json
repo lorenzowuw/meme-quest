@@ -1,0 +1,21 @@
+{
+  "baseHandSize": 5,
+  "maxHandSize": 10,
+  "baseEnergyPerTurn": 6,
+  "maxEnergy": 12,
+  "startingGold": 10,
+  "shopPriceMultiplier": 1.0,
+  "levelExpCurve": [0, 20, 45, 80, 130, 200, 290, 410, 560, 750],
+  "levelBonuses": [
+    { "hpBonus": 0, "energyBonus": 0, "unlocksSlot": false, "skillUpgrade": false, "passiveSlot": false },
+    { "hpBonus": 10, "energyBonus": 5, "unlocksSlot": true, "skillUpgrade": false, "passiveSlot": false },
+    { "hpBonus": 20, "energyBonus": 10, "unlocksSlot": false, "skillUpgrade": true, "passiveSlot": false },
+    { "hpBonus": 30, "energyBonus": 15, "unlocksSlot": true, "skillUpgrade": false, "passiveSlot": false },
+    { "hpBonus": 45, "energyBonus": 20, "unlocksSlot": false, "skillUpgrade": true, "passiveSlot": false },
+    { "hpBonus": 60, "energyBonus": 25, "unlocksSlot": false, "skillUpgrade": false, "passiveSlot": true },
+    { "hpBonus": 75, "energyBonus": 30, "unlocksSlot": false, "skillUpgrade": true, "passiveSlot": false },
+    { "hpBonus": 90, "energyBonus": 35, "unlocksSlot": true, "skillUpgrade": false, "passiveSlot": false },
+    { "hpBonus": 100, "energyBonus": 40, "unlocksSlot": false, "skillUpgrade": true, "passiveSlot": false },
+    { "hpBonus": 120, "energyBonus": 50, "unlocksSlot": false, "skillUpgrade": false, "passiveSlot": true }
+  ]
+}

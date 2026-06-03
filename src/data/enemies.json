@@ -1,0 +1,233 @@
+[
+  {
+    "id": "forest_wolf",
+    "name": "森林狼",
+    "tier": "normal",
+    "hp": 20,
+    "energy": 3,
+    "description": "迷雾森林中常见的掠食者，成群出没。",
+    "intents": [
+      { "type": "attack", "value": 5, "description": "撕咬" },
+      { "type": "attack", "value": 5, "description": "撕咬" },
+      { "type": "defense", "value": 3, "description": "警戒" }
+    ],
+    "rewards": { "exp": 10, "gold": 5, "cardRarity": "white" },
+    "area": "forest"
+  },
+  {
+    "id": "forest_treant",
+    "name": "树精",
+    "tier": "normal",
+    "hp": 30,
+    "energy": 4,
+    "description": "被古老魔法唤醒的古树，行动缓慢但防御极高。",
+    "intents": [
+      { "type": "defense", "value": 5, "description": "树皮硬化" },
+      { "type": "attack", "value": 8, "description": "枝干横扫" },
+      { "type": "buff", "value": 3, "description": "自然回复" }
+    ],
+    "rewards": { "exp": 12, "gold": 4, "cardRarity": "white" },
+    "area": "forest"
+  },
+  {
+    "id": "forest_shadow",
+    "name": "暗影兽",
+    "tier": "elite",
+    "hp": 45,
+    "energy": 5,
+    "description": "潜伏在迷雾中的暗影生物，行动诡秘。",
+    "intents": [
+      { "type": "attack", "value": 8, "description": "暗影突袭" },
+      { "type": "debuff", "value": 2, "description": "暗影缠绕" },
+      { "type": "attack", "value": 10, "description": "致命扑击" }
+    ],
+    "phaseThreshold": 0.3,
+    "phaseIntents": [
+      { "type": "attack", "value": 12, "description": "狂暴暗影" },
+      { "type": "attack", "value": 12, "description": "狂暴暗影" }
+    ],
+    "rewards": { "exp": 25, "gold": 12, "cardRarity": "blue" },
+    "area": "forest"
+  },
+  {
+    "id": "boss_tree_king",
+    "name": "树精之王",
+    "tier": "boss",
+    "hp": 80,
+    "energy": 6,
+    "description": "迷雾森林的统治者，拥有操纵植物的力量。",
+    "intents": [
+      { "type": "attack", "value": 8, "description": "藤蔓鞭击" },
+      { "type": "buff", "value": 5, "description": "森林祝福" },
+      { "type": "attack", "value": 12, "description": "万木齐鸣" },
+      { "type": "defense", "value": 8, "description": "古树之盾" }
+    ],
+    "phaseThreshold": 0.5,
+    "phaseIntents": [
+      { "type": "attack", "value": 12, "description": "狂暴生长" },
+      { "type": "attack", "value": 15, "description": "根须缠绕" },
+      { "type": "buff", "value": 8, "description": "生命汲取" },
+      { "type": "summon", "value": 2, "description": "召唤树精" }
+    ],
+    "rewards": { "exp": 50, "gold": 30, "cardRarity": "purple" },
+    "area": "forest"
+  },
+  {
+    "id": "ruins_golem",
+    "name": "石像兵",
+    "tier": "normal",
+    "hp": 25,
+    "energy": 3,
+    "description": "古城遗迹中的活化雕像，古老守卫的残骸。",
+    "intents": [
+      { "type": "attack", "value": 6, "description": "石拳" },
+      { "type": "defense", "value": 4, "description": "石化" }
+    ],
+    "rewards": { "exp": 11, "gold": 5, "cardRarity": "white" },
+    "area": "ruins"
+  },
+  {
+    "id": "ruins_ghost",
+    "name": "遗迹幽灵",
+    "tier": "elite",
+    "hp": 35,
+    "energy": 5,
+    "description": "徘徊在古城中的残魂，能穿透物理防御。",
+    "intents": [
+      { "type": "attack", "value": 7, "description": "灵魂冲击" },
+      { "type": "debuff", "value": 3, "description": "虚弱诅咒" },
+      { "type": "attack", "value": 9, "description": "怨灵附体" }
+    ],
+    "rewards": { "exp": 22, "gold": 10, "cardRarity": "blue" },
+    "area": "ruins"
+  },
+  {
+    "id": "boss_ruins_watcher",
+    "name": "遗迹守灵",
+    "tier": "boss",
+    "hp": 75,
+    "energy": 7,
+    "description": "古城遗迹的最终守卫，融合了机关与亡灵之力。",
+    "intents": [
+      { "type": "attack", "value": 9, "description": "机关利刃" },
+      { "type": "buff", "value": 4, "description": "符文充能" },
+      { "type": "attack", "value": 14, "description": "亡魂风暴" }
+    ],
+    "phaseThreshold": 0.5,
+    "phaseIntents": [
+      { "type": "debuff", "value": 4, "description": "灵魂撕裂" },
+      { "type": "attack", "value": 16, "description": "最终审判" },
+      { "type": "summon", "value": 2, "description": "召唤石像兵" }
+    ],
+    "rewards": { "exp": 55, "gold": 32, "cardRarity": "purple" },
+    "area": "ruins"
+  },
+  {
+    "id": "flame_imp",
+    "name": "小火魔",
+    "tier": "normal",
+    "hp": 18,
+    "energy": 4,
+    "description": "烈焰之地最低级的恶魔，数量众多。",
+    "intents": [
+      { "type": "attack", "value": 6, "description": "火球" },
+      { "type": "attack", "value": 6, "description": "火球" }
+    ],
+    "rewards": { "exp": 10, "gold": 4, "cardRarity": "white" },
+    "area": "flame"
+  },
+  {
+    "id": "flame_lava_beast",
+    "name": "熔岩兽",
+    "tier": "elite",
+    "hp": 50,
+    "energy": 5,
+    "description": "由熔岩凝聚而成的巨兽，触之即熔。",
+    "intents": [
+      { "type": "attack", "value": 10, "description": "熔岩吐息" },
+      { "type": "defense", "value": 5, "description": "岩浆护甲" },
+      { "type": "attack", "value": 12, "description": "烈焰冲撞" }
+    ],
+    "rewards": { "exp": 28, "gold": 14, "cardRarity": "blue" },
+    "area": "flame"
+  },
+  {
+    "id": "boss_flame_lord",
+    "name": "炎魔领主",
+    "tier": "boss",
+    "hp": 90,
+    "energy": 7,
+    "description": "烈焰之地的主宰，纯粹的毁灭化身。",
+    "intents": [
+      { "type": "attack", "value": 10, "description": "烈焰鞭" },
+      { "type": "buff", "value": 6, "description": "地狱之火" },
+      { "type": "attack", "value": 16, "description": "流星火山" }
+    ],
+    "phaseThreshold": 0.5,
+    "phaseIntents": [
+      { "type": "attack", "value": 18, "description": "焚天灭地" },
+      { "type": "debuff", "value": 5, "description": "灼热之息" },
+      { "type": "attack", "value": 20, "description": "末日烈焰" }
+    ],
+    "rewards": { "exp": 60, "gold": 35, "cardRarity": "purple" },
+    "area": "flame"
+  },
+  {
+    "id": "frost_wraith",
+    "name": "冰霜怨灵",
+    "tier": "normal",
+    "hp": 22,
+    "energy": 3,
+    "description": "冰封神殿中的寒冰亡灵，散发着刺骨的寒气。",
+    "intents": [
+      { "type": "attack", "value": 5, "description": "寒冰刺" },
+      { "type": "debuff", "value": 2, "description": "冰冻" }
+    ],
+    "rewards": { "exp": 12, "gold": 5, "cardRarity": "white" },
+    "area": "frost"
+  },
+  {
+    "id": "boss_frost_dragon",
+    "name": "冰霜巨龙",
+    "tier": "boss",
+    "hp": 100,
+    "energy": 8,
+    "description": "冰封神殿的霸主，上古冰霜巨龙。",
+    "intents": [
+      { "type": "attack", "value": 12, "description": "龙息" },
+      { "type": "buff", "value": 5, "description": "冰鳞护甲" },
+      { "type": "attack", "value": 15, "description": "尾扫" }
+    ],
+    "phaseThreshold": 0.5,
+    "phaseIntents": [
+      { "type": "attack", "value": 18, "description": "极寒风暴" },
+      { "type": "debuff", "value": 4, "description": "深度冻结" },
+      { "type": "attack", "value": 22, "description": "龙息·极" }
+    ],
+    "rewards": { "exp": 70, "gold": 40, "cardRarity": "orange" },
+    "area": "frost"
+  },
+  {
+    "id": "boss_chaos_lord",
+    "name": "混沌之主",
+    "tier": "boss",
+    "hp": 120,
+    "energy": 10,
+    "description": "混沌深渊的终极主宰，法则的扭曲者。",
+    "intents": [
+      { "type": "attack", "value": 14, "description": "混沌之触" },
+      { "type": "buff", "value": 8, "description": "虚空之力" },
+      { "type": "attack", "value": 18, "description": "法则崩坏" },
+      { "type": "debuff", "value": 5, "description": "精神侵蚀" }
+    ],
+    "phaseThreshold": 0.5,
+    "phaseIntents": [
+      { "type": "attack", "value": 22, "description": "混沌降临" },
+      { "type": "attack", "value": 25, "description": "虚空湮灭" },
+      { "type": "buff", "value": 10, "description": "混沌再生" },
+      { "type": "summon", "value": 3, "description": "召唤暗影" }
+    ],
+    "rewards": { "exp": 100, "gold": 60, "cardRarity": "red" },
+    "area": "chaos"
+  }
+]

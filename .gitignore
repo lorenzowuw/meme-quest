@@ -23,6 +23,11 @@ tmp/
 *.zip
 *.vsix
 
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
 # 图片（如非资产可以取消注释）
 # *.png
 # *.jpg

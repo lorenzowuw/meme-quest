@@ -1,0 +1,58 @@
+[
+  {
+    "id": "bless_first_strike",
+    "name": "先发制人",
+    "description": "本场战斗第一次攻击伤害翻倍",
+    "effect": { "damageMultiplier": 2 },
+    "duration": "battle"
+  },
+  {
+    "id": "bless_wealth",
+    "name": "财运亨通",
+    "description": "本场战斗金币获取+30%",
+    "effect": { "goldGain": 30 },
+    "duration": "battle"
+  },
+  {
+    "id": "bless_resurgence",
+    "name": "绝境重生",
+    "description": "血量第一次低于50%时自动回复30%",
+    "effect": { "heal": 30 },
+    "duration": "battle"
+  },
+  {
+    "id": "bless_agile",
+    "name": "思维敏捷",
+    "description": "本场战斗抽牌数+1",
+    "effect": { "drawCards": 1 },
+    "duration": "battle"
+  },
+  {
+    "id": "bless_energy",
+    "name": "能量充盈",
+    "description": "本场战斗能量上限+2",
+    "effect": { "energyGain": 2 },
+    "duration": "battle"
+  },
+  {
+    "id": "bless_tough",
+    "name": "坚不可摧",
+    "description": "本场战斗敌人攻击降低20%",
+    "effect": { "armor": 5 },
+    "duration": "battle"
+  },
+  {
+    "id": "bless_shield",
+    "name": "初始护盾",
+    "description": "战斗开始时获得10点护甲",
+    "effect": { "armor": 10 },
+    "duration": "battle"
+  },
+  {
+    "id": "bless_luck",
+    "name": "幸运眷顾",
+    "description": "本场战斗稀有卡出现率提高",
+    "effect": {},
+    "duration": "battle"
+  }
+]
